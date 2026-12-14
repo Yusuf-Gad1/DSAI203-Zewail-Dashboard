@@ -1,0 +1,53 @@
+
+body { background: #F4F7FA; }
+.combined-header {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 32px 28px 18px;
+    color: #123B5D;
+}
+.combined-header p {
+    color: #2878B5;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    margin-bottom: 9px;
+}
+.combined-header h1 {
+    font-size: 30px;
+    margin-bottom: 7px;
+}
+.combined-header span {
+    color: #718096;
+    font-size: 14px;
+}
+.combined-main {
+    width: 100%;
+    padding-bottom: 25px;
+}
+.member-section {
+    width: 100%;
+    margin: 0 auto 30px;
+    padding-top: 8px;
+}
+.member-label {
+    max-width: 1250px;
+    margin: 0 auto 10px;
+    padding: 0 28px;
+    color: #58718A;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+.member-section .dashboard {
+    margin-left: auto;
+    margin-right: auto;
+}
+#part2-section .topbar {
+    border-top: 1px solid #E5EDF5;
+}
+@media (max-width: 650px) {
+    .combined-header { padding: 24px 16px 14px; }
+    .combined-header h1 { font-size: 24px; }
+    .member-label { padding: 0 16px; }
+}

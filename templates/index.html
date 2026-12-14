@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zewail University Dashboard</title>
+
+    <!-- All three parts use amCharts 5 in the updated submissions. -->
+    <script src="https://cdn.amcharts.com/lib/5/index.js"></script>
+    <script src="https://cdn.amcharts.com/lib/5/xy.js"></script>
+    <script src="https://cdn.amcharts.com/lib/5/percent.js"></script>
+    <script src="https://cdn.amcharts.com/lib/5/themes/Animated.js"></script>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='dashboard_Part1.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='dashboard_Part3.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='dashboard_Part2.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='dashboard_shared.css') }}">
+</head>
+<body>
+
+<header class="combined-header">
+    <p>DSAI 203 · FALL 2026</p>
+    <h1>Zewail University Dashboard</h1>
+    <span>Student Enrollment · Financial Overview · Academic Performance</span>
+</header>
+
+<main class="combined-main">
+    {% include "_Part1.html" %}
+    {% include "_Part2.html" %}
+    {% include "_Part3.html" %}
+</main>
+
+<!-- Each section's JavaScript remains in a separate module and file. -->
+<script type="module" src="{{ url_for('static', filename='dashboard_Part1.js') }}"></script>
+<script type="module" src="{{ url_for('static', filename='dashboard_Part2.js') }}"></script>
+<script type="module" src="{{ url_for('static', filename='dashboard_Part3.js') }}"></script>
+
+</body>
+</html>

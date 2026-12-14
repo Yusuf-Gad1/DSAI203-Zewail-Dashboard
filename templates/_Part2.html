@@ -1,0 +1,153 @@
+<section class="member-section member-part2 part2-section" id="part2-section">
+<div class="member-label">PART 2 - FINANCIAL OVERVIEW</div>
+<header class="topbar">
+        <div class="brand">
+            <div class="brand-mark">Z</div>
+            <div>
+                <h1>Zewail University</h1>
+                <p>Financial Dashboard</p>
+            </div>
+        </div>
+
+        <div class="header-label">Integration & Visualization Project</div>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome-section">
+            <div>
+                <p class="eyebrow">DASHBOARD OVERVIEW</p>
+                <h2>University Financial Overview</h2>
+                <p class="welcome-text">
+                    Explore revenue and expenses across schools and academic years.
+                </p>
+            </div>
+
+            <div class="year-filter">
+                <label for="yearFilter">Academic Year</label>
+                <select id="yearFilter">
+                    <option value="2024">2024 / 2025</option>
+                    <option value="2025">2025 / 2026</option>
+                    <option value="2026" selected>2026 / 2027</option>
+                </select>
+            </div>
+        </section>
+
+        <section class="summary-grid">
+            <div class="summary-card">
+                <p>Total Revenue</p>
+                <h3 id="totalRevenue">0</h3>
+                <span>Million EGP</span>
+            </div>
+
+            <div class="summary-card">
+                <p>Total Expenses</p>
+                <h3 id="totalExpenses">0</h3>
+                <span>Million EGP</span>
+            </div>
+
+            <div class="summary-card">
+                <p>Net Balance</p>
+                <h3 id="netBalance">0</h3>
+                <span>Million EGP</span>
+            </div>
+        </section>
+
+        <section class="school-section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">GENERAL FILTER</p>
+                    <h2>Select a School</h2>
+                </div>
+
+                <p class="filter-note">
+                    Choose one school to update all charts
+                </p>
+            </div>
+
+            <div class="school-options">
+                <label class="school-option">
+                    <input type="radio" name="school" value="All" checked>
+                    <span>All Schools</span>
+                </label>
+
+                <label class="school-option">
+                    <input type="radio" name="school" value="Business">
+                    <span>Business</span>
+                </label>
+
+                <label class="school-option">
+                    <input type="radio" name="school" value="Computer Science">
+                    <span>Computer Science</span>
+                </label>
+
+                <label class="school-option">
+                    <input type="radio" name="school" value="Engineering">
+                    <span>Engineering</span>
+                </label>
+
+                <label class="school-option">
+                    <input type="radio" name="school" value="Science">
+                    <span>Science</span>
+                </label>
+            </div>
+        </section>
+
+        <section class="charts-grid">
+
+            <div class="chart-card">
+                <div class="chart-heading">
+                    <div>
+                        <p class="eyebrow">FINANCIAL DISTRIBUTION</p>
+                        <h3>Revenue vs Expenses</h3>
+                    </div>
+
+                    <span class="chart-tag">Donut Chart</span>
+                </div>
+
+                <div class="chart-container donut-container" id="part2DonutChart"></div>
+
+                <p class="chart-description">
+                    Shows the share of total revenue and expenses for the selected filters.
+                </p>
+            </div>
+
+            <div class="chart-card">
+                <div class="chart-heading">
+                    <div>
+                        <p class="eyebrow">FINANCIAL COMPARISON</p>
+                        <h3>Revenue vs Expenses by Term</h3>
+                    </div>
+
+                    <span class="chart-tag">Clustered Bar Chart</span>
+                </div>
+
+                <div class="chart-container" id="part2BarChart"></div>
+
+                <p class="chart-description">
+                    Compares revenue and expenses across Fall, Spring, and Summer terms.
+                </p>
+            </div>
+
+        </section>
+
+        <section class="info-section">
+            <div>
+                <p class="eyebrow">HOW TO USE</p>
+                <h3>Dashboard Filters</h3>
+                <p>
+                    Change the academic year or select a school.
+                    All summary cards and charts will update automatically.
+                </p>
+            </div>
+
+            <div class="info-icon">↗</div>
+        </section>
+
+        <footer>
+            <p>Financial overview and comparisons</p>
+            
+        </footer>
+
+    </main>
+</section>

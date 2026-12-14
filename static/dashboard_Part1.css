@@ -1,0 +1,360 @@
+
+:root {
+    --navy: #123B5D;
+    --blue: #2878B5;
+    --teal: #2A9D8F;
+    --amber: #E9A23B;
+    --red: #D9534F;
+
+    --background: #F4F7FA;
+    --white: #FFFFFF;
+
+    --text: #243746;
+    --muted: #718096;
+    --border: #DCE4EC;
+}
+
+
+/* =========================================
+   Global Styles
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+.dashboard {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 35px 28px;
+}
+
+
+/* =========================================
+   Header
+========================================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.subtitle {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    color: var(--navy);
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+.description {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.server-badge {
+    background: #DDEFEA;
+    color: #176B5C;
+    padding: 10px 15px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+/* =========================================
+   Chart Cards
+========================================= */
+
+.chart-card {
+    background: var(--white);
+    padding: 28px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+
+    box-shadow: 0 4px 18px rgba(18, 59, 93, 0.06);
+}
+
+.chart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 22px;
+}
+
+.chart-header h2 {
+    color: var(--navy);
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.chart-header p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* =========================================
+   Bar Chart Controls
+========================================= */
+
+.chart-controls {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+}
+
+.filter-control {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 220px;
+}
+
+.filter-control label {
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.filter-control select {
+    width: 100%;
+    padding: 11px 13px;
+
+    background: var(--white);
+    color: var(--text);
+
+    border: 1px solid var(--border);
+    border-radius: 8px;
+
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+}
+
+.filter-control select:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(40, 120, 181, 0.12);
+}
+
+
+/* =========================================
+   Back Button
+========================================= */
+
+.back-button {
+    padding: 11px 15px;
+
+    background: var(--navy);
+    color: var(--white);
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.back-button:hover {
+    background: var(--blue);
+}
+
+.back-button[hidden] {
+    display: none;
+}
+
+
+/* =========================================
+   Bar Chart
+========================================= */
+
+#barChart {
+    width: 100%;
+    height: 430px;
+}
+
+.chart-hint {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+
+/* =========================================
+   Line Chart Filters
+========================================= */
+
+.line-filter {
+    background: #F8FAFC;
+    border: 1px solid #E5ECF2;
+    border-radius: 10px;
+
+    padding: 18px 20px;
+    margin-bottom: 20px;
+}
+
+.line-filter-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.line-filter-heading h3 {
+    color: var(--navy);
+    font-size: 14px;
+}
+
+.text-button {
+    background: transparent;
+    border: none;
+
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.text-button:hover {
+    text-decoration: underline;
+}
+
+
+/* School Checkboxes */
+
+.checkbox-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+}
+
+.school-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: var(--text);
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.school-checkbox input {
+    width: 16px;
+    height: 16px;
+    accent-color: var(--blue);
+    cursor: pointer;
+}
+
+
+/* =========================================
+   Line Chart
+========================================= */
+
+#lineChart {
+    width: 100%;
+    height: 430px;
+}
+
+
+/* =========================================
+   Footer
+========================================= */
+
+footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 12px;
+    padding: 12px 0;
+}
+
+
+/* =========================================
+   Responsive Design
+========================================= */
+
+@media (max-width: 850px) {
+
+    .chart-header {
+        flex-direction: column;
+    }
+
+    .chart-controls {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .filter-control {
+        flex: 1;
+        min-width: 180px;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .dashboard {
+        padding: 22px 14px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .header h1 {
+        font-size: 27px;
+    }
+
+    .chart-card {
+        padding: 18px;
+    }
+
+    .chart-header h2 {
+        font-size: 19px;
+    }
+
+    .chart-controls {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .filter-control {
+        width: 100%;
+    }
+
+    .checkbox-list {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    #barChart,
+    #lineChart {
+        height: 350px;
+    }
+
+}

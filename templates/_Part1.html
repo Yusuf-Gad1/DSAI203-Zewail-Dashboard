@@ -1,0 +1,77 @@
+<section class="member-section member-part1" id="part1-section"><div class="member-label">PART 1 - ENROLLMENT AND STUDENT DISTRIBUTION</div><div class="dashboard">
+<!-- Header -->
+<header class="header">
+<div>
+<p class="subtitle">DATA INTEGRATION &amp; VISUALIZATION</p>
+<h1>Zewail University</h1>
+<p class="description">Academic Analytics Dashboard</p>
+</div>
+<div class="server-badge">
+            DASHBOARD MODULE
+        </div>
+</header>
+<!-- Chart 1: School / Program Bar Chart -->
+<section class="chart-card">
+<div class="chart-header">
+<div>
+<h2 id="barChartTitle">Students by School</h2>
+<p id="barChartSubtitle">
+                    Compare student enrollment across academic schools
+                </p>
+</div>
+<div class="chart-controls">
+<div class="filter-control">
+<label for="barTermFilter">
+                        Academic Term
+                    </label>
+<select id="barTermFilter">
+<option value="">Loading...</option>
+</select>
+</div>
+<button class="back-button" hidden="" id="backButton">
+                    ← Back to Schools
+                </button>
+</div>
+</div>
+<div id="barChart"></div>
+<p class="chart-hint" id="barChartHint">
+            Click any school bar to explore its programs.
+        </p>
+</section>
+<!-- Chart 2: Enrollment Trend Line Chart -->
+<section class="chart-card">
+<div class="chart-header">
+<div>
+<h2>Student Enrollment Trend</h2>
+<p>
+                    Average student enrollment across academic years
+                </p>
+</div>
+</div>
+<!-- Independent School Checkbox Filter -->
+<div class="line-filter">
+<div class="line-filter-heading">
+<h3>Select Schools to Display</h3>
+<button class="text-button" id="selectAllButton">
+                    Select All
+                </button>
+</div>
+<div class="checkbox-list" id="schoolCheckboxes">
+<p>Loading schools...</p>
+</div>
+</div>
+<!-- Line Chart -->
+<div id="lineChart"></div>
+<p class="chart-hint">
+            Each line represents one school. Yearly values are calculated
+            as the average of available term enrollment totals.
+        </p>
+</section>
+<!-- Footer -->
+<footer>
+<p>
+            Zewail University Academic Analytics |
+            Enrollment and student trends
+        </p>
+</footer>
+</div></section>
